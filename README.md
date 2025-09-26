@@ -1,1 +1,2 @@
-# 110lab3
+# CSIS 110 Lab3
+Fall 2025
